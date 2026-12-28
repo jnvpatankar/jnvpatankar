@@ -22,6 +22,12 @@ CNN based system that classifies skin type from images and recommends personalis
 Tech: Python, TensorFlow, Keras, CNN, Streamlit
 Repo: https://github.com/jnvpatankar/skincare
 
+### Aether
+3D and cadastral mapping web app with Leaflet maps, drone video upload, YOLO object detection and GeoJSON generation.
+Tech: Python, FastAPI, YOLOv8, OpenCV, Leaflet, HTML, CSS, JavaScript
+Repo: https://github.com/jnvpatankar/aether
+Live demo: https://aether-kmhy.onrender.com/
+
 ## Tech Stack
 Python, C, JavaScript, TypeScript, TensorFlow, Keras, scikit-learn, NLTK, Sentence Transformers, EasyOCR, FastAPI, Flask, SQLAlchemy, Jupyter Notebook, Git, GitHub
 
