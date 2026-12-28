@@ -10,6 +10,7 @@ Chief Event Organiser at ISA-RAIT Student Chapter. Interested in data analysis, 
 Smart expense tracker for Indian users. Converts bank and UPI SMS alerts and payment screenshots into a categorised dashboard with duplicate detection, anomaly alerts and budget warnings.
 Tech: Python, FastAPI, SQLAlchemy, scikit-learn, EasyOCR, JavaScript, Plotly.js
 Repo: https://github.com/jnvpatankar/spend-sense
+Live demo: https://spend-sense-ly8u.onrender.com/
 
 ### RecruitIQ
 AI powered applicant tracking system and resume matcher with Applicant and Recruiter modes, semantic matching and candidate ranking.
